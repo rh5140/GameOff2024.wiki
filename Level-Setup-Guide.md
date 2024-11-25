@@ -9,6 +9,9 @@ Mostly self-explanatory.
 
 Each day has its own folder with a Unity scene, Yarn project, and Yarn script.
 
+## About prefabs
+Changing a prefab directly (instead of the instance of the prefab in a scene) will update ALL PREFAB INSTANCES. This will be useful when we update the UI. You don't need to know the details to set up the levels, but if you run into issues or just want to learn more, here's the Unity documentation on prefabs for more info: https://docs.unity3d.com/6000.0/Documentation/Manual/Prefabs.html. 
+
 ## Setting up a new level
 Delete any GameObjects already in the scene. Drag the LevelPrefab from `Assets/Prefabs` into the scene.
 
@@ -40,6 +43,3 @@ If clicking the inspection point should change the image for the item, check "Ch
 Change the dialogue nodes to the ones in the project
 
 ![image](https://github.com/user-attachments/assets/f7006367-90c7-4ebd-8532-e1e4154e7f6f)
-
-## About prefabs
-Changing a prefab directly (instead of the instance of the prefab in a scene) will update ALL PREFAB INSTANCES. This will be useful when we update the UI. Here's the Unity documentation on prefabs for more info: https://docs.unity3d.com/6000.0/Documentation/Manual/Prefabs.html
