@@ -8,6 +8,8 @@ Defined in [YarnCommands.cs](https://github.com/rh5140/GameOff2024/blob/main/Cat
 - {true/false} is case-sensitive and for whether the character appears on screen or not
 - Ex. {Character Fern true} will display Fern, the pitiful robot, on screen
 
+*Remember to set the sprite back to false at the end of the scene they're in*
+
 ## Changing Background
 `<<Scene {IMAGE FILE NAME}>>
 - On the writing end, just put a comment instead of the command -- programmers can handle putting in the correct filename (case-sensitive)
