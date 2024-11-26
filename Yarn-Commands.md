@@ -11,7 +11,7 @@ Defined in [YarnCommands.cs](https://github.com/rh5140/GameOff2024/blob/main/Cat
 *Remember to set the sprite back to false at the end of the scene they're in*
 
 ## Changing Background
-`<<Scene {IMAGE FILE NAME}>>
+`<<Scene {IMAGE FILE NAME}>>`
 - On the writing end, just put a comment instead of the command -- programmers can handle putting in the correct filename (case-sensitive)
 
 ## Show/Hide Selina and Item on Screen
@@ -24,4 +24,4 @@ Defined in [YarnCommands.cs](https://github.com/rh5140/GameOff2024/blob/main/Cat
 `<<neighbor_selection>>`
 
 ## Changing Scene
-`<<change_scene {UNITY SCENE NAME}>>
+`<<change_scene {UNITY SCENE NAME}>>`
