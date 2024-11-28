@@ -20,6 +20,9 @@ Defined in [YarnCommands.cs](https://github.com/rh5140/GameOff2024/blob/main/Cat
 ## Initiate Item Interaction
 `<<item_interaction>>`
 
+## End Item Interaction and Hide Item Sprite
+`<<hide_item>>`
+
 ## Initiate Neighbor Selection
 `<<neighbor_selection>>`
 
