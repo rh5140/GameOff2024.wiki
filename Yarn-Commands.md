@@ -28,3 +28,7 @@ Defined in [YarnCommands.cs](https://github.com/rh5140/GameOff2024/blob/main/Cat
 
 ## Changing Scene
 `<<change_scene {UNITY SCENE NAME}>>`
+
+## Play Audio File
+`<<play_audio {AUDIO_FILE_NAME}>>`
+- The audio file must be inside the Assets/Resources/Audio folder
