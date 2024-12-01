@@ -28,23 +28,28 @@ Defined in [YarnCommands.cs](https://github.com/rh5140/GameOff2024/blob/main/Cat
 
 ## Changing Scene
 `<<change_scene {UNITY SCENE NAME}>>`
-- Fades in the transition card (should update text with `<<update_card {STRING}>>`
+- Fades in the transition card (should update text with `<<update_card {STRING}>>`)
 
 ## Play Audio File
 `<<play_audio {AUDIO_FILE_NAME}>>`
 - The audio file must be inside the Assets/Resources/Audio folder
 
 ## Transition Cards
-<<wait  1.5>>
+`<<wait 1.5>>`
 - MUST INCLUDE THIS DELAY AFTER EACH FADE OUT to prevent dialogue from running while card is fading out
+
 `<<update_card {STRING}>>`
 - DO BEFORE EACH DAY'S SCENE TRANSITION
 - You can include spaces by enclosing the string in quotes, like "Day 1"
+
 `<<commute_to_home {STRING}>>`
+
 `<<wait 2.5>>`
+
 - Command for FADING IN a transition card DURING A SCENE (not between) with the desired string
 - You can include spaces by enclosing the string in quotes, like "Later that day,\nat Apartment T8..."
-- MUST INCLUDE THE LAY
+- MUST INCLUDE THE DELAY
 - Bad naming -- I thought this would only be used for TART scenes but needed to also be used for the ONE MEOWNTH LATER in the epilogue
+
 `<<home_from_tart>>`
 - Command for FADING OUT the current transition card
