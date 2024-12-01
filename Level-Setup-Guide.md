@@ -43,3 +43,6 @@ If clicking the inspection point should change the image for the item, check "Ch
 Change the dialogue nodes to the ones in the project
 
 ![image](https://github.com/user-attachments/assets/f7006367-90c7-4ebd-8532-e1e4154e7f6f)
+
+## Transition cards
+TransitionCard is a child of YarnCommands -- the text displayed will be the text that appears at the START of the Unity scene
